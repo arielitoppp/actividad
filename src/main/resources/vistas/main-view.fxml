@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="mainContainer" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.MainController">
+   <left>
+      <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="340.0" prefWidth="107.0" BorderPane.alignment="CENTER">
+         <children>
+            <ToggleButton fx:id="tgbtnProductos" mnemonicParsing="false" text="productos" />
+            <ToggleButton fx:id="tgbtnUsuarios" mnemonicParsing="false" text="usuarios" />
+            <ToggleButton fx:id="tgbtnVentas" mnemonicParsing="false" text="ventas" />
+            <Label fx:id="lblUsuario" prefHeight="36.0" prefWidth="66.0" text="invitado" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <StackPane fx:id="contentArea" prefHeight="340.0" prefWidth="285.0" style="-fx-background-color: blue;" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>
